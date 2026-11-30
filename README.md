@@ -57,4 +57,4 @@ None. The recipe data and page behavior run entirely in the browser.
 
 - The page contains one hard-coded recipe. It does not load recipes from an API, save user changes, or support adding recipes through the interface.
 - Ingredient quantities scale linearly from the one-serving values, and all results are rounded to one decimal place. The page does not adjust units or round quantities for practical cooking measurements.
-- No automated test command is documented. For a manual check, try the serving buttons and direct input, check that the minimum stays at one, switch sections at a narrow width, resize to desktop and back, and confirm that the status message updates.
+- No automated test command is documented. For a manual check, try the serving buttons and direct input, check that the minimum stays at one, switch sections at a narrow width, resize to desktop and back, and confirm that the status message updates through screen reader
